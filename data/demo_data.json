@@ -1,0 +1,61 @@
+{
+ "203.0.113.10": {
+  "virustotal": [
+   "malicious",
+   "14 malicious / 2 suspicious of 90 engines",
+   [
+    "c2"
+   ]
+  ],
+  "abuseipdb": [
+   "malicious",
+   "confidence 96/100, 210 reports (90 days)"
+  ],
+  "urlhaus": [
+   "unknown",
+   "not listed"
+  ]
+ },
+ "evil-login.example.com": {
+  "virustotal": [
+   "malicious",
+   "9 malicious of 90 engines",
+   [
+    "phishing"
+   ]
+  ],
+  "urlhaus": [
+   "malicious",
+   "listed in URLhaus",
+   [
+    "phishing"
+   ]
+  ]
+ },
+ "198.51.100.77": {
+  "virustotal": [
+   "suspicious",
+   "1 malicious / 2 suspicious of 90 engines"
+  ],
+  "abuseipdb": [
+   "clean",
+   "confidence 3/100, 1 reports (90 days)"
+  ]
+ },
+ "8.8.8.8": {
+  "virustotal": [
+   "clean",
+   "0 malicious of 90 engines"
+  ],
+  "abuseipdb": [
+   "clean",
+   "confidence 0/100, 0 reports"
+  ]
+ },
+ "example.org": {
+  "virustotal": [
+   "clean",
+   "0 malicious of 90 engines"
+  ]
+ }
+}

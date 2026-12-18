@@ -1,0 +1,22 @@
+[
+ {
+  "ioc": "203.0.113.10",
+  "label": "bad"
+ },
+ {
+  "ioc": "evil-login.example.com",
+  "label": "bad"
+ },
+ {
+  "ioc": "8.8.8.8",
+  "label": "good"
+ },
+ {
+  "ioc": "example.org",
+  "label": "good"
+ },
+ {
+  "ioc": "198.51.100.77",
+  "label": "good"
+ }
+]
