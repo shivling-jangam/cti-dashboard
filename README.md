@@ -1,5 +1,5 @@
 # CTI Dashboard: IOC Enrichment and Analysis
-Live demo: (add your Streamlit link here after deploying)
+Live demo: (https://cti-dashboard-gyyf732rfzfcztjfcmcglk.streamlit.app)
 
 An IOC enrichment and analysis tool for L1 SOC work. It validates indicators (IP, domain, URL, hash), checks VirusTotal, AbuseIPDB and URLhaus, combines them with a documented score, and exports a defanged blocklist and PDF report. It is not a threat intelligence platform.
 
